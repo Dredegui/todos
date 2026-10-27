@@ -5,9 +5,9 @@
              Title="Timer">
     <Grid Padding="32" RowDefinitions="*,Auto,*">
         <VerticalStackLayout Grid.Row="1" Spacing="18" HorizontalOptions="Center" VerticalOptions="Center">
-            <Label Text="TIMER" FontSize="14" CharacterSpacing="3" TextColor="#72809A" HorizontalOptions="Center" />
+            <Label Text="TIMER" Style="{StaticResource AccentLabelStyle}" FontSize="14" CharacterSpacing="3" HorizontalOptions="Center" />
             <Label Text="00:00:00" FontSize="56" FontAttributes="Bold" HorizontalOptions="Center" />
-            <Label Text="Timer controls and activity categories will go here." FontSize="16" TextColor="#72809A" HorizontalTextAlignment="Center" />
+            <Label Text="Timer controls and activity categories will go here." Style="{StaticResource MutedLabelStyle}" FontSize="16" HorizontalTextAlignment="Center" />
         </VerticalStackLayout>
     </Grid>
 </ContentPage>
