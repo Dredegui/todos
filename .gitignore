@@ -1,0 +1,13 @@
+# Build outputs
+**/bin/
+**/obj/
+
+# IDE files
+.vs/
+.vscode/
+*.user
+*.suo
+
+# macOS / Windows noise
+.DS_Store
+Thumbs.db
