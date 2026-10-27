@@ -1,14 +1,17 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8" ?>
 <ResourceDictionary xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
-             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             x:Class="FocusPlanner.Resources.Styles.DarkTheme">
-    <Color x:Key="TextColor">#F3F4F6</Color>
-    <Color x:Key="PrimaryColor">#34D399</Color>
-    <Color x:Key="OnPrimary">#064E3B</Color>
-    <Color x:Key="PrimaryContainer">#065F46</Color>
-    <Color x:Key="OnPrimaryContainer">#A7F3D0</Color>
-    <Color x:Key="Secondary">#6EE7B7</Color>
-    <Color x:Key="BackgroundColor">#111827</Color>
-    <Color x:Key="Tertiary">#374151</Color>
-    <Color x:Key="OnTertiary">#F3F4F6</Color>
+                    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                    x:Class="FocusPlanner.Resources.Styles.DarkTheme">
+    <Color x:Key="DarkTextColor">#F3F4F6</Color>
+    <Color x:Key="DarkPrimaryColor">#34D399</Color>
+    <Color x:Key="DarkOnPrimary">#064E3B</Color>
+    <Color x:Key="DarkPrimaryContainer">#065F46</Color>
+    <Color x:Key="DarkOnPrimaryContainer">#A7F3D0</Color>
+    <Color x:Key="DarkSecondaryColor">#6EE7B7</Color>
+    <Color x:Key="DarkBackgroundColor">#111827</Color>
+    <Color x:Key="DarkSurfaceColor">#1F2937</Color>
+    <Color x:Key="DarkTertiaryColor">#374151</Color>
+    <Color x:Key="DarkOnTertiary">#F3F4F6</Color>
+    <Color x:Key="DarkMutedTextColor">#9CA3AF</Color>
+    <Color x:Key="DarkBorderColor">#374151</Color>
 </ResourceDictionary>

@@ -1,14 +1,17 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8" ?>
 <ResourceDictionary xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
-             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             x:Class="FocusPlanner.Resources.Styles.LightTheme">
-    <Color x:Key="TextColor">#000000</Color>
-    <Color x:Key="PrimaryColor">#10B981</Color>
-    <Color x:Key="OnPrimary">#FFFFFF</Color>
-    <Color x:Key="PrimaryContainer">#D1FAE5</Color>
-    <Color x:Key="OnPrimaryContainer">#047857</Color>
-    <Color x:Key="Secondary">#059669</Color>
-    <Color x:Key="BackgroundColor">#FFFFFF</Color>
-    <Color x:Key="Tertiary">#F3F4F6</Color>
-    <Color x:Key="OnTertiary">#1F2937</Color>
+                    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                    x:Class="FocusPlanner.Resources.Styles.LightTheme">
+    <Color x:Key="LightTextColor">#1F2937</Color>
+    <Color x:Key="LightPrimaryColor">#047857</Color>
+    <Color x:Key="LightOnPrimary">#FFFFFF</Color>
+    <Color x:Key="LightPrimaryContainer">#D1FAE5</Color>
+    <Color x:Key="LightOnPrimaryContainer">#065F46</Color>
+    <Color x:Key="LightSecondaryColor">#10B981</Color>
+    <Color x:Key="LightBackgroundColor">#F7FBF8</Color>
+    <Color x:Key="LightSurfaceColor">#FFFFFF</Color>
+    <Color x:Key="LightTertiaryColor">#E8F3ED</Color>
+    <Color x:Key="LightOnTertiary">#1F2937</Color>
+    <Color x:Key="LightMutedTextColor">#64748B</Color>
+    <Color x:Key="LightBorderColor">#D1E4D8</Color>
 </ResourceDictionary>
