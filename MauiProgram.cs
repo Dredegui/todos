@@ -18,7 +18,8 @@ public static class MauiProgram
 #if DEBUG
 		builder.Logging.AddDebug();
 #endif
-
-		return builder.Build();
+        builder.Services.AddSingleton<FocusSessionDatabase>();
+        builder.Services.AddTransient<TimerPage>();
+        return builder.Build();
 	}
 }
