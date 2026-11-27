@@ -17,6 +17,10 @@
 
     <Style x:Key="AccentLabelStyle" TargetType="Label" BasedOn="{StaticResource BaseLabelStyle}">
         <Setter Property="TextColor" Value="{AppThemeBinding Light={StaticResource LightPrimaryColor}, Dark={StaticResource DarkPrimaryColor}}" />
+    </Style>
+
+    <Style x:Key="AccentLabelStyleBold" TargetType="Label" BasedOn="{StaticResource BaseLabelStyle}">
+        <Setter Property="TextColor" Value="{AppThemeBinding Light={StaticResource LightPrimaryColor}, Dark={StaticResource DarkPrimaryColor}}" />
         <Setter Property="FontFamily" Value="OpenSansSemibold" />
     </Style>
 
