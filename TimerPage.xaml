@@ -13,7 +13,7 @@
             <HorizontalStackLayout HorizontalOptions="Center" VerticalOptions="Center">
                 <Button Text="Start" Clicked="StartTimer" Style="{StaticResource PrimaryButtonStyle}" />
                 <Button Text="Stop" Clicked="StopTimer" Style="{StaticResource PrimaryButtonStyle}" />
-                <Button Text="Reset" Clicked="ResetTimer" Style="{StaticResource PrimaryButtonStyle}" />
+                <Button Text="Finish" Clicked="FinishTimer" Style="{StaticResource PrimaryButtonStyle}" />
             </HorizontalStackLayout>
 
             

@@ -1,6 +1,3 @@
-using FocusPlanner.Resources.Styles;
-using Microsoft.Maui.Controls;
-using System;
 using System.Diagnostics;
 
 namespace FocusPlanner;
@@ -8,6 +5,7 @@ namespace FocusPlanner;
 public partial class TimerPage : ContentPage
 {
     private readonly Stopwatch stopwatch = new Stopwatch();
+    private DateTime startTime = DateTime.MinValue;
     private readonly IDispatcherTimer _displayTimer;
 
     FocusSessionDatabase database;
@@ -23,6 +21,10 @@ public partial class TimerPage : ContentPage
 
     private void StartTimer(object sender, EventArgs e)
     {
+        if (startTime == DateTime.MinValue)
+        {
+                startTime = DateTime.Now;
+        }
         stopwatch.Start();
         _displayTimer.Start();
         TimeLabel.Style = (Style)Application.Current.Resources["BaseLabelStyle"];
@@ -37,8 +39,16 @@ public partial class TimerPage : ContentPage
         UpdateDisplay();
     }
 
-    private void ResetTimer(object sender, EventArgs e)
+    private async void FinishTimer(object sender, EventArgs e)
     {
+        if (_displayTimer.IsRunning) {
+            var newSession = new FocusSession {
+                StartTime = startTime,
+                Duration = stopwatch.Elapsed
+            };
+            await database.SaveSessionAsync(newSession);
+        }
+        startTime = DateTime.MinValue;
         stopwatch.Reset();
         _displayTimer.Stop();
         TimeLabel.Style = (Style)Application.Current.Resources["MutedLabelStyle"];

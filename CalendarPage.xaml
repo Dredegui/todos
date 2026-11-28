@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FocusPlanner.CalendarPage"
+             Title="Calendar">
+    <VerticalStackLayout Spacing="18" VerticalOptions="Center" HorizontalOptions="Center">
+        <Label Text="SESSIONS" Style="{StaticResource AccentLabelStyle}" FontSize="14" VerticalOptions="Start" HorizontalOptions="Center" />
+        <HorizontalStackLayout Spacing="30" VerticalOptions="Center" HorizontalOptions="Center">
+            <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center">
+                <Label Style="{StaticResource BaseLabelStyle}" Text="Monthly" FontAttributes="Bold" FontSize="35"/>
+                <Label x:Name="monthlyTotal" Style="{StaticResource BaseLabelStyle}" Text="0h 0m" FontSize="35" HorizontalOptions="Center"/>
+            </VerticalStackLayout>
+            <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center">
+                <Label Style="{StaticResource BaseLabelStyle}" Text="Today" FontAttributes="Bold" FontSize="35"/>
+                <Label x:Name="dailyTotal" Style="{StaticResource BaseLabelStyle}" Text="0h 0m" FontSize="35" HorizontalOptions="Center"/>
+            </VerticalStackLayout>
+            <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center">
+                <Label Style="{StaticResource BaseLabelStyle}" Text="Latest" FontAttributes="Bold" FontSize="35"/>
+                <Label x:Name="latestTotal" Style="{StaticResource BaseLabelStyle}" Text="0h 0m" FontSize="35" HorizontalOptions="Center"/>
+            </VerticalStackLayout>
+        </HorizontalStackLayout>
+    </VerticalStackLayout>
+</ContentPage>

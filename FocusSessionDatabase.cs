@@ -2,6 +2,7 @@
 using System;
 using System.Collections.Generic;
 using System.Text;
+using System.Diagnostics;
 
 namespace FocusPlanner;
 
@@ -14,6 +15,7 @@ public class FocusSessionDatabase
         if (database != null)
             return;
         database = new SQLiteAsyncConnection(DatabaseSettings.DatabasePath, DatabaseSettings.Flags);
+        Debug.WriteLine(DatabaseSettings.DatabasePath);
         await database.CreateTableAsync<FocusSession>();
     }
 
@@ -29,10 +31,11 @@ public class FocusSessionDatabase
         return await database.Table<FocusSession>().Where(s => s.StartTime.Date.Equals(date.Date)).ToListAsync();
     }
 
-    public async Task<List<FocusSession>> GetTodaySessions()
+    
+    public async Task<FocusSession> GetLatestSession()
     {
         await InitializeAsync();
-        return await GetDaySessions(DateTime.Today);
+        return await database.Table<FocusSession>().OrderByDescending(s => s.Id).FirstOrDefaultAsync();
     }
     
     public async Task<int> SaveSessionAsync(FocusSession session)

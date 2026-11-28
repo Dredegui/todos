@@ -20,6 +20,7 @@ public static class MauiProgram
 #endif
         builder.Services.AddSingleton<FocusSessionDatabase>();
         builder.Services.AddTransient<TimerPage>();
+        builder.Services.AddTransient<CalendarPage>();
         return builder.Build();
 	}
 }

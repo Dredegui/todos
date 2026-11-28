@@ -7,5 +7,6 @@
     <TabBar>
         <ShellContent Title="Home" ContentTemplate="{DataTemplate local:MainPage}" Route="home" />
         <ShellContent Title="Timer" ContentTemplate="{DataTemplate local:TimerPage}" Route="timer" />
+        <ShellContent Title="Calendar" ContentTemplate="{DataTemplate local:CalendarPage}" Route="calendar" />
     </TabBar>
 </Shell>
